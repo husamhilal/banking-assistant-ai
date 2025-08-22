@@ -23,10 +23,10 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 
 # 6) Set environment variables HERE (edit to your endpoints/deployment)
-$env:AZURE_OPENAI_ENDPOINT = "https://your-openai-resource.openai.azure.com"
-$env:AZURE_OPENAI_CHAT_DEPLOYMENT = "gpt-5-mini"   # your deployment name
+$env:AZURE_OPENAI_ENDPOINT = "https://demo-ai-kk-resource.openai.azure.com"
+$env:AZURE_OPENAI_CHAT_DEPLOYMENT = "gpt-5-mini"
 $env:AZURE_OPENAI_API_VERSION = "2024-02-15-preview"
-$env:AZURE_DOCUMENT_INTELLIGENCE_ENDPOINT = "https://your-docintel.cognitiveservices.azure.com"
+$env:AZURE_DOCUMENT_INTELLIGENCE_ENDPOINT = "https://demo-doc-intel-kk.cognitiveservices.azure.com"
 
 # SQLite path (local on-prem simulation)
 $env:SQLITE_DB_PATH = (Join-Path $PSScriptRoot "data\banking.db")
